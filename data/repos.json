@@ -183,7 +183,7 @@
     "language": "Python",
     "name": "fx-rates-pipeline",
     "private": false,
-    "pushed_at": "2026-11-27T00:41:51Z",
+    "pushed_at": "2026-11-28T00:08:47Z",
     "topics": [
       "api",
       "currency-risk",
@@ -261,6 +261,32 @@
       "olist",
       "python",
       "sales-analytics",
+      "sql"
+    ]
+  },
+  "melbourne-short-term-rentals": {
+    "archived": false,
+    "description": "Melbourne's short-term rental market from Inside Airbnb data (15.6k active listings): size-for-size pricing by council, host concentration, and ~4,000 entire homes that look like full-time short stays, set against long-term rents. DuckDB SQL + Python.",
+    "fork": false,
+    "html_url": "https://github.com/nisha1324/melbourne-short-term-rentals",
+    "language": "Python",
+    "name": "melbourne-short-term-rentals",
+    "private": false,
+    "pushed_at": "2026-11-29T16:02:30Z",
+    "topics": [
+      "airbnb",
+      "business-analytics",
+      "data-analysis",
+      "data-quality",
+      "duckdb",
+      "housing",
+      "melbourne",
+      "open-data",
+      "pandas",
+      "property-analytics",
+      "python",
+      "real-estate",
+      "short-term-rentals",
       "sql"
     ]
   },
