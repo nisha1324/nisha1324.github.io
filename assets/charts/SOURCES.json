@@ -43,6 +43,10 @@
     "sha256": "ec2c5dfcb44ef16028a665c8a65c3d48867e046894973c93948f2e00e8d31f89",
     "url": "https://raw.githubusercontent.com/nisha1324/marketing-lead-funnel/87e74f0a67a1938931f5636c6cefb4e698a0e862/results/charts/08_time_to_first_sale.png"
   },
+  "melbourne-short-term-rentals.png": {
+    "sha256": "1ee812a8da21e83903426854494e257c245acab02e764adef3266de78695354b",
+    "url": "https://raw.githubusercontent.com/nisha1324/melbourne-short-term-rentals/0e8ec6e84e5d90a2b4cb2a789806202edbcdc88e/results/charts/12_full_time_by_council.png"
+  },
   "nem-demand-forecasting.png": {
     "sha256": "85d5dd6099bc49a5b3bd2f181f9ebc01f3ef5aba4bd4240ff48ada8abf7ff9c6",
     "url": "https://raw.githubusercontent.com/nisha1324/nem-demand-forecasting/17b189dc58b3722ee7873d08b895cdcf53d61217/results/charts/buffer_promise_kept.png"

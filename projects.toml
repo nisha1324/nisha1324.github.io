@@ -15,6 +15,23 @@ url = "https://nisha1324.github.io/"
 og_headline = "Business analysis · Data analysis · Applied AI"
 
 [[project]]
+slug = "melbourne-short-term-rentals"
+title = "Melbourne Short-Term Rentals"
+kind = "Housing & property market analytics"
+finished = "2026-11-29"
+question = "How big is Melbourne's Airbnb market really, what do listings charge, who runs them, and how many entire homes look like full-time short stays taken off the long-term rental market?"
+stat = "4,091"
+stat_label = "active entire homes look like full-time short stays (26.2% of active listings). Hosts with a single listing run 37.0% of them"
+finding = "Short-term rental analytics in DuckDB SQL and Python on Inside Airbnb's Melbourne snapshot of September 2026, set against Homes Victoria's long-term rents by council, tested by GitHub Actions on each push (only aggregates are committed, as Inside Airbnb asks). The headline count overstates the market by about two-thirds: only 15,595 of 25,715 listings had a review in the 12 months to the scrape, and 82.3% of those are entire homes. Council price tables mislead until homes are compared size for size: Casey and Wyndham are the 2nd and 3rd dearest of 30 councils by their own medians, but 24th and 26th size for size. 192 hosts with 10 or more listings run 30.8% of listings, 46.5% in the City of Melbourne but 11.3% in Yarra Ranges. 4,091 entire homes look full-time: they take short stays, were booked an estimated 90 nights or more, had reviews in 9 or more of the 12 months and still take bookings; Yarra Ranges has 16.3 of them per 100 new leases a year, more than twice the City of Melbourne's 7.0. 82.8% of those compared gross more than a year's long-term rent (a median 1.53x, before costs), but short-stay flats and houses need a median 110 nights to match a year's rent and 65.4% fell short."
+so_what = "Size the issue on active listings and on homes that look full-time, not the headline count, and quote a range (3,324 to 4,324 if 30-70% of stays leave a review). Write rules around how a home is used, not how many listings its host has: a rule aimed only at operators would miss 66.2% of full-time-looking homes. Investors should compare suburbs size for size and check the break-even nights for the home type and council, then take off the costs, before choosing short stays over a lease."
+stack = ["Python", "pandas", "DuckDB", "SQL", "matplotlib", "pytest", "GitHub Actions"]
+data = "Inside Airbnb, Melbourne (CC BY 4.0); Homes Victoria Rental Report (CC BY 4.0)"
+data_url = "https://insideairbnb.com/get-the-data/"
+chart = "results/charts/12_full_time_by_council.png"
+chart_commit = "0e8ec6e84e5d90a2b4cb2a789806202edbcdc88e"
+chart_alt = "Horizontal bar chart of full-time-looking short-stay flats and houses per 100 new leases signed in a year, for 30 Melbourne councils. Yarra Ranges is far ahead at 16.3 (240 homes), then the City of Melbourne at 7.0 (1,941 homes), Yarra at 5.7 and Port Phillip at 4.5. Every other council is under 3, and Wyndham and Melton are lowest at 0.2. The subtitle calls it a yardstick of scale, not a share of the rental stock."
+
+[[project]]
 slug = "consumer-complaints-analytics"
 title = "Consumer Complaints Analytics"
 kind = "Complaints analytics & early-warning monitoring"
