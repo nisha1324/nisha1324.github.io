@@ -183,7 +183,7 @@
     "language": "Python",
     "name": "fx-rates-pipeline",
     "private": false,
-    "pushed_at": "2026-11-28T00:08:47Z",
+    "pushed_at": "2026-12-03T18:19:49Z",
     "topics": [
       "api",
       "currency-risk",
@@ -340,6 +340,33 @@
       "regional-analysis",
       "small-business",
       "sql"
+    ]
+  },
+  "nger-corporate-emissions": {
+    "archived": false,
+    "description": "Australian corporate greenhouse emissions (NGER 2008-09 to 2024-25, Safeguard 2023-24 to 2024-25): who emits most, who is really cutting, and which sectors and groups face rising Safeguard costs. DuckDB SQL + Python, with a star-schema model and DAX for Power BI.",
+    "fork": false,
+    "html_url": "https://github.com/nisha1324/nger-corporate-emissions",
+    "language": "Python",
+    "name": "nger-corporate-emissions",
+    "private": false,
+    "pushed_at": "2026-12-04T15:49:35Z",
+    "topics": [
+      "australia",
+      "business-analytics",
+      "climate",
+      "data-analysis",
+      "data-quality",
+      "duckdb",
+      "emissions",
+      "esg",
+      "open-data",
+      "pandas",
+      "power-bi",
+      "python",
+      "sql",
+      "star-schema",
+      "sustainability"
     ]
   },
   "purchase-to-pay-process-mining": {
