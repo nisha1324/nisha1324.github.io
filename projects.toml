@@ -15,6 +15,23 @@ url = "https://nisha1324.github.io/"
 og_headline = "Business analysis · Data analysis · Applied AI"
 
 [[project]]
+slug = "nger-corporate-emissions"
+title = "Australian Corporate Emissions"
+kind = "ESG & emissions analytics"
+finished = "2026-12-04"
+question = "Which Australian corporations emit most, who is really cutting, and where will the Safeguard Mechanism's falling limits cost the most?"
+stat = "72%"
+stat_label = "of Safeguard facilities (149 of 208) were above their baseline in 2024-25, and their combined shortfall grew 58% in a year, to 14.42 Mt"
+finding = "Emissions analytics in DuckDB SQL and Python on 17 years of the Clean Energy Regulator's NGER corporate tables (2008-09 to 2024-25) and its Safeguard Mechanism facility data (2023-24 and 2024-25), with every report rerun by GitHub Actions on each push. Controlling corporations emitted 294.6 Mt of scope 1 in 2024-25, 13.0% below the 2018-19 peak, and the corporations in the table in both years account for more than the whole fall (-48.9 Mt against -44.0 Mt). 6 corporations made half of all cuts, mostly by using less energy: net energy fell 9.8% and emissions per unit of energy only 3.5%. Published figures need checking: power stations reported in full by two corporations put up to 5.9 Mt a year into the table twice, and 89% of Genuity's apparent cut is Callide C moving to another corporation's report. Under the Safeguard, covered emissions fell 2.3% in a year and baselines 7.3%; at the 195 facilities in the scheme both years, emissions on the scheme's measure changed by +0.04 Mt while their baselines fell by 6.39 Mt. Coal mining has 49% of the shortfall and Queensland 40%, and ten corporations hold 44% of the scheme's covered emissions. A star-schema model with 44 DAX measures and 9 check queries carries the results into Power BI."
+so_what = "Judge each Safeguard facility by whether its emissions fall faster than its baseline, on the same facilities, and ask how much of the gap it will close with its own cuts rather than carbon units. Look at coal-mining and Queensland exposure first, and at mine methane (62% of coal mining's covered emissions). Rank Safeguard exposure by the share of a company's scope 1 under a facility baseline, not by its scope 1: of the 20 biggest scope 1 emitters, 11 have under 5% at Safeguard facilities and 8 have 80% or more. Before crediting a company's cut, check which facilities explain it, and count jointly run power stations once when adding companies up."
+stack = ["Python", "pandas", "DuckDB", "SQL", "Power BI (DAX)", "matplotlib", "pytest", "GitHub Actions"]
+data = "NGER and Safeguard Mechanism data, Clean Energy Regulator (CC BY 4.0)"
+data_url = "https://cer.gov.au/markets/reports-and-data/nger-reporting-data-and-registers"
+chart = "results/charts/09_safeguard_gap_bridge.png"
+chart_commit = "3ff2a23866fc66c85d9fa340c782f9bbf95f3e09"
+chart_alt = "Waterfall chart of Safeguard facilities' emissions minus their baselines, before carbon units, from 2023-24 to 2024-25. It starts at +0.21 Mt. Baselines falling at the same facilities add +6.39 Mt, the change in those facilities' emissions adds +0.04 Mt, 24 facilities leaving the scheme add +0.60 Mt and 12 entering add +0.19 Mt, ending at +7.43 Mt. The title says 89% of the widening gap is baselines falling at the same facilities."
+
+[[project]]
 slug = "melbourne-short-term-rentals"
 title = "Melbourne Short-Term Rentals"
 kind = "Housing & property market analytics"
